@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Flora Hyderabad - Divine Doorstep Flower Delivery</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-gold': '#c59b27',
+                        'maroon-divine': '#4a0e17',
+                        'soft-cream': '#fdfbf7',
+                        'whatsapp-green': '#25D366',
+                        'text-dark': '#2c2523',
+                        'text-muted': '#6b5e5a',
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        #flower-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 99;
+            overflow: hidden;
+        }
+
+        .bloom {
+            position: absolute;
+            pointer-events: none;
+            animation: fall linear forwards;
+            opacity: 0.8;
+            user-select: none;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-50px) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.8;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(105vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-soft-cream text-text-dark font-inter antialiased overflow-x-hidden relative">
+
+<!-- Background Blooming Animation Layer -->
+<div id="flower-container"></div>
+
+<header class="bg-white text-center py-6 px-5 shadow-[0_4px_30px_rgba(74,14,23,0.03)] border-b-[3px] border-primary-gold sticky top-0 z-[100]">
+    <a href="/" class="font-cinzel text-3xl font-bold text-maroon-divine decoration-0 tracking-[2px] inline-block transition-transform hover:scale-105">
+        Prime <span class="text-primary-gold">Flora</span>
+    </a>
+    <div class="text-[11px] uppercase tracking-[2px] text-text-muted mt-1.5 font-semibold">
+        Premium Apartment Flower Delivery · Hyderabad
+    </div>
+</header>
+
+<main id="order-flow" class="relative z-10 w-full px-4 sm:px-6">
+    <div class="max-w-[650px] mx-auto pt-12 pb-8 text-center">
+        <div class="inline-block bg-primary-gold/10 text-maroon-divine py-1.5 px-4 rounded-full text-xs font-semibold tracking-wide mb-5 border border-primary-gold/20 font-cinzel">
+            Pure · Sacred · Farm-Fresh
+        </div>
+        <h1 class="font-cinzel text-3xl sm:text-4xl text-maroon-divine mb-4 font-bold leading-tight">
+            Bring Auspicious Purity To Your Morning Prayers 🌸
+        </h1>
+        <p class="text-base text-text-muted max-w-[520px] mx-auto mb-10 leading-relaxed">
+            Handpicked traditional flowers delivered safely right to your apartment doorstep before 7:00 AM every day.
+        </p>
+        
+        <div class="bg-white p-6 sm:p-8 rounded-2xl mb-10 text-left shadow-[0_10px_30px_rgba(74,14,23,0.04)] border border-[#f3ece1] flex flex-col gap-5 transition-all hover:shadow-[0_15px_40px_rgba(74,14,23,0.08)]">
+            <div class="flex items-start group">
+                <div class="bg-soft-cream text-primary-gold w-7 h-7 flex items-center justify-center rounded-full mr-3.5 flex-shrink-0 font-bold border border-primary-gold/20 group-hover:bg-primary-gold group-hover:text-white transition-colors">
+                    ✓
+                </div>
+                <div class="text-[15px] leading-relaxed text-text-muted">
+                    <strong class="text-maroon-divine font-semibold">No Minimum Order Value:</strong> Even your modest daily requirement of ₹20 is handled with deep devotion and delivered for free.
+                </div>
+            </div>
+            <div class="flex items-start group">
+                <div class="bg-soft-cream text-primary-gold w-7 h-7 flex items-center justify-center rounded-full mr-3.5 flex-shrink-0 font-bold border border-primary-gold/20 group-hover:bg-primary-gold group-hover:text-white transition-colors">
+                    ✓
+                </div>
+                <div class="text-[15px] leading-relaxed text-text-muted">
+                    <strong class="text-maroon-divine font-semibold">Zero Upfront Risk:</strong> No subscription contract, no advance money required. Purity always comes first.
+                </div>
+            </div>
+            <div class="flex items-start group">
+                <div class="bg-soft-cream text-primary-gold w-7 h-7 flex items-center justify-center rounded-full mr-3.5 flex-shrink-0 font-bold border border-primary-gold/20 group-hover:bg-primary-gold group-hover:text-white transition-colors">
+                    ✓
+                </div>
+                <div class="text-[15px] leading-relaxed text-text-muted">
+                    <strong class="text-maroon-divine font-semibold">Convenient Weekly Bill:</strong> Accept fresh divine offerings daily all week long. Pay easily via a single consolidated UPI link on Sundays.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-[650px] mx-auto mb-12">
+        <h2 class="font-cinzel text-center text-maroon-divine text-xl sm:text-2xl mb-6 tracking-wide font-bold">
+            The Daily Pooja Blessing Pack
+        </h2>
+        <div class="bg-white rounded-2xl p-7 sm:p-9 border-t-4 border-primary-gold shadow-[0_12px_35px_rgba(74,14,23,0.05)] text-center relative overflow-hidden">
+            <h3 class="font-cinzel text-maroon-divine text-xl sm:text-2xl font-bold tracking-wide">Daily Pooja Pocket Pack</h3>
+            <p class="text-sm sm:text-base text-text-muted mt-3 mb-6 leading-relaxed relative z-10">
+                Fresh loose ritual flowers (Sacred Chamanthi, Fragrant Mallepoolu, Auspicious Mandaram, Vibrant Marigolds, Tulsi, Bilva Leaves, and Choice Seasonal Petals) delivered pristine for your morning household deity, threshold, and rangoli decoration.
+            </p>
+            <div class="inline-block bg-soft-cream text-maroon-divine text-2xl sm:text-3xl font-bold py-2 px-6 rounded-full border border-[#f3ece1] relative z-10">
+                From ₹20 <span class="text-sm font-normal text-text-muted">/ day (Billed Weekly)</span>
+            </div>
+            <div class="mt-5 text-[13px] text-primary-gold font-semibold tracking-wide flex items-center justify-center gap-2">
+                <span>★</span> Complimentary Doorstep Delivery to Gated Communities
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Guide Section -->
+    <div class="max-w-[650px] mx-auto mb-16 bg-white rounded-2xl p-7 sm:p-9 shadow-[0_12px_35px_rgba(74,14,23,0.05)] border border-[#f3ece1]">
+        <h2 class="font-cinzel text-center text-maroon-divine text-xl sm:text-2xl mb-3 tracking-wide font-bold">✨ Ask Our Divine Guide</h2>
+        <p class="text-sm text-text-muted mb-6 text-center">Unsure which flowers are auspicious for your specific prayers, deities, or upcoming festivals? Ask our AI assistant.</p>
+        
+        <div class="flex flex-col gap-4">
+            <textarea id="ai-query" rows="2" placeholder="E.g., What flowers should I offer to Lord Shiva on Mondays?" class="w-full p-4 border border-[#e2d7c7] rounded-xl text-[15px] bg-[#faf8f5] text-text-dark transition-all duration-300 focus:outline-none focus:border-primary-gold focus:bg-white focus:ring-4 focus:ring-primary-gold/10 resize-none"></textarea>
+            <button onclick="askDivineGuide()" id="ask-btn" class="w-full sm:w-auto self-end bg-primary-gold text-white border-none py-3 px-8 text-sm font-semibold rounded-xl cursor-pointer shadow-[0_6px_20px_rgba(197,155,39,0.3)] transition-all duration-300 hover:bg-[#b08922] hover:-translate-y-0.5 tracking-wide flex items-center justify-center gap-2">
+                <span>Ask Guide</span>
+            </button>
+        </div>
+        
+        <div id="ai-response-container" class="hidden mt-6 bg-[#fdfbf7] p-5 rounded-xl border border-primary-gold/20 text-[14.5px] text-text-dark leading-relaxed">
+            <div id="ai-loading" class="hidden text-center text-primary-gold py-4">
+                <span class="animate-pulse flex flex-col items-center justify-center gap-3">
+                    <svg class="animate-spin h-6 w-6 text-primary-gold" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    Consulting sacred wisdom...
+                </span>
+            </div>
+            <div id="ai-response" class="hidden text-text-muted prose prose-sm prose-p:mb-2"></div>
+        </div>
+    </div>
+
+    <!-- Booking Form Section -->
+    <div class="max-w-[550px] mx-auto mb-16 bg-white rounded-2xl p-7 sm:p-10 shadow-[0_15px_45px_rgba(74,14,23,0.08)] border border-[#f1e6d5] text-center relative overflow-hidden">
+        <h2 class="font-cinzel text-maroon-divine text-xl sm:text-2xl mb-2 font-bold tracking-wide">Schedule Daily Deliveries</h2>
+        <p class="text-sm text-text-muted mb-8">Please fill in your flat location below. Keerthana will coordinate execution details instantly over WhatsApp.</p>
+        
+        <form id="interestForm" onsubmit="handleSubmit(event)" class="text-left space-y-5 relative z-10">
+            <div>
+                <label for="name" class="block text-[13px] font-semibold text-maroon-divine mb-2 uppercase tracking-wide">Full Name</label>
+                <input type="text" id="name" required placeholder="Enter your name" 
+                       class="w-full p-3.5 border border-[#e2d7c7] rounded-xl text-[15px] bg-[#faf8f5] text-text-dark transition-all duration-300 focus:outline-none focus:border-primary-gold focus:bg-white focus:ring-4 focus:ring-primary-gold/10 placeholder:text-gray-400">
+            </div>
+            <div>
+                <label for="whatsapp" class="block text-[13px] font-semibold text-maroon-divine mb-2 uppercase tracking-wide">WhatsApp Contact Number</label>
+                <input type="tel" id="whatsapp" required placeholder="Enter your 10-digit number" pattern="[0-9]{10}"
+                       class="w-full p-3.5 border border-[#e2d7c7] rounded-xl text-[15px] bg-[#faf8f5] text-text-dark transition-all duration-300 focus:outline-none focus:border-primary-gold focus:bg-white focus:ring-4 focus:ring-primary-gold/10 placeholder:text-gray-400">
+            </div>
+            <div>
+                <label for="apartment" class="block text-[13px] font-semibold text-maroon-divine mb-2 uppercase tracking-wide">Apartment / Society Name</label>
+                <input type="text" id="apartment" required placeholder="E.g., My Home Avatar / Aparna Sarovar" 
+                       class="w-full p-3.5 border border-[#e2d7c7] rounded-xl text-[15px] bg-[#faf8f5] text-text-dark transition-all duration-300 focus:outline-none focus:border-primary-gold focus:bg-white focus:ring-4 focus:ring-primary-gold/10 placeholder:text-gray-400">
+            </div>
+            <div>
+                <label for="flat" class="block text-[13px] font-semibold text-maroon-divine mb-2 uppercase tracking-wide">Block & Flat Number</label>
+                <input type="text" id="flat" required placeholder="E.g., Block C, Flat 905" 
+                       class="w-full p-3.5 border border-[#e2d7c7] rounded-xl text-[15px] bg-[#faf8f5] text-text-dark transition-all duration-300 focus:outline-none focus:border-primary-gold focus:bg-white focus:ring-4 focus:ring-primary-gold/10 placeholder:text-gray-400">
+            </div>
+            <button type="submit" class="w-full bg-maroon-divine text-white border-none p-4 text-base font-semibold rounded-xl cursor-pointer shadow-[0_6px_20px_rgba(74,14,23,0.2)] transition-all duration-300 hover:bg-[#35090f] hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(74,14,23,0.25)] tracking-wide mt-4 flex items-center justify-center gap-2">
+                <span>Schedule with Keerthana</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+        </form>
+
+        <div class="bg-gradient-to-br from-[#fffcf7] to-[#fdf5e6] border border-dashed border-primary-gold p-6 rounded-xl text-sm text-maroon-divine mt-8 text-left leading-relaxed relative z-10 shadow-sm">
+            <strong>🙏 A Humble Request from Local Founders:</strong><br>
+            We are starting this venture with absolute dedication but <strong>zero customers today</strong>. To earn your invaluable trust, we ask for no advanced payment. If our early morning flower quality brings peace to your household, <strong>please support our side hustle and share our name with your neighbors.</strong> Every single small flat means everything to us.
+        </div>
+    </div>
+</main>
+
+<!-- Success State Section -->
+<div id="success-state" class="hidden relative z-10 w-full px-4 sm:px-6">
+    <div class="max-w-[550px] mx-auto my-12 sm:my-20 bg-white rounded-2xl p-8 sm:p-10 shadow-[0_15px_45px_rgba(74,14,23,0.08)] border border-[#f1e6d5] text-center">
+        <div class="text-6xl mb-6">✨</div>
+        <h1 class="font-cinzel text-maroon-divine text-2xl sm:text-3xl mb-4 font-bold leading-tight">Thank You For Your Support!</h1>
+        <p class="text-[15.5px] text-text-dark mb-8 leading-relaxed" id="success-msg"></p>
+        
+        <div class="bg-soft-cream border-l-4 border-primary-gold p-5 text-left mb-8 rounded-r-lg shadow-sm">
+            <strong class="text-sm text-maroon-divine font-cinzel font-bold block">🌸 Final Custom Setup Step:</strong>
+            <p class="text-[14px] text-text-muted mt-2 leading-relaxed">
+                We have generated your secure communication text. Please tap the button below to send your scheduling request directly to Keerthana's WhatsApp.
+            </p>
+        </div>
+
+        <a href="#" id="whatsapp-link" target="_blank" rel="noopener noreferrer" class="inline-flex w-full items-center justify-center bg-whatsapp-green text-white decoration-0 p-4.5 text-[15px] font-bold rounded-xl shadow-[0_6px_20px_rgba(37,211,102,0.3)] transition-all hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(37,211,102,0.4)]">
+            Click to Confirm Schedule via WhatsApp
+        </a>
+    </div>
+</div>
+
+<footer class="bg-text-dark text-[#dcd1cd] text-center py-10 px-5 relative z-10 text-[13px] border-t-4 border-maroon-divine">
+    <strong class="font-cinzel text-primary-gold text-[16px] tracking-wide block mb-3">Absolute Freshness & Sacred Purity 🌺</strong>
+    <div class="opacity-80 text-[13px] space-y-1.5">
+        <p>Direct Hotline: <strong>8143800705</strong> (Keerthana)</p>
+        <p>Prime Flora &middot; Hyderabad, India</p>
+    </div>
+</footer>
+
+<script>
+    const flowerContainer = document.getElementById('flower-container');
+    // Added Hibiscus (🌺) and Tulsi/Leaves (🌿) to the animation
+    const flowerTypes = ['🌸', '💮', '✨', '🌼', '🏵️', '🌺', '🌿'];
+
+    function createBloom() {
+        if (document.hidden) return;
+        const bloom = document.createElement('div');
+        bloom.classList.add('bloom');
+        bloom.innerText = flowerTypes[Math.floor(Math.random() * flowerTypes.length)];
+        bloom.style.left = Math.random() * 100 + 'vw';
+        const size = Math.random() * 15 + 12;
+        bloom.style.fontSize = size + 'px';
+        const duration = Math.random() * 5 + 6; 
+        bloom.style.animationDuration = duration + 's';
+        flowerContainer.appendChild(bloom);
+        
+        setTimeout(() => {
+            if(bloom.parentNode === flowerContainer) bloom.remove();
+        }, duration * 1000);
+    }
+
+    setInterval(createBloom, 500);
+
+    function handleSubmit(event) {
+        event.preventDefault();
+        const name = document.getElementById('name').value;
+        const phone = document.getElementById('whatsapp').value;
+        const apartment = document.getElementById('apartment').value;
+        const flat = document.getElementById('flat').value;
+        
+        const message = `🙏 Namaste Keerthana! I want to support Prime Flora and book a morning schedule.\n\n✨ Name: ${name}\n🏢 Apartment: ${apartment}\n🚪 Flat No: ${flat}\n📞 Phone: ${phone}\n\nI have registered on your portal. Please confirm my morning delivery schedule!`;
+        const waURL = `https://wa.me/918143800705?text=${encodeURIComponent(message)}`;
+        
+        document.getElementById('success-msg').innerHTML = `Namaste <strong class="font-semibold text-maroon-divine">${name}</strong>, your premium location preference data for <strong class="font-semibold text-maroon-divine">${flat}, ${apartment}</strong> has been secured in our direct queue system.`;
+        document.getElementById('whatsapp-link').href = waURL;
+        
+        document.getElementById('order-flow').style.opacity = '0';
+        setTimeout(() => {
+            document.getElementById('order-flow').classList.add('hidden');
+            document.getElementById('success-state').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }, 300);
+    }
+
+    async function askDivineGuide() {
+        const queryInput = document.getElementById('ai-query');
+        const query = queryInput.value.trim();
+        if (!query) return;
+
+        const container = document.getElementById('ai-response-container');
+        const loading = document.getElementById('ai-loading');
+        const responseDiv = document.getElementById('ai-response');
+        const btn = document.getElementById('ask-btn');
+
+        container.classList.remove('hidden');
+        loading.classList.remove('hidden');
+        responseDiv.classList.add('hidden');
+        btn.disabled = true;
+        btn.style.opacity = '0.7';
+
+        // NOTE: For the AI Guide to work in a live downloaded file, you would typically need to supply an API Key here.
+        // As a placeholder for client-side code, it calls the endpoint directly. 
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent`;
+
+        const systemPrompt = "You are a knowledgeable, respectful, and deeply traditional assistant for Prime Flora, a premium apartment flower delivery service in Hyderabad. You specialize in Hindu pooja rituals, deities, and traditional Indian flowers. Provide short, polite, and helpful advice on which flowers to offer to which deities, or how to use flowers for festivals. Keep responses concise (max 2 short paragraphs). Maintain a serene, respectful, and slightly poetic tone. Do NOT use markdown headers. You may use bold text. Suggest subscribing to Prime Flora for daily fresh deliveries at the end.";
+
+        const payload = {
+            contents: [{ parts: [{ text: query }] }],
+            systemInstruction: { parts: [{ text: systemPrompt }] }
+        };
+
+        try {
+            const response = await fetch(apiUrl, {
+               
